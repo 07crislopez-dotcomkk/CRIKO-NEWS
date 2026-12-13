@@ -489,5 +489,5 @@ const tick=async f=>{await Promise.all([loadQ(),loadNews(f).catch(()=>0)]);if(['
 tick();
 setInterval(()=>{if(!document.hidden)tick()},60000);
 </script>
-</body>
+<script src="duo.js"></script></body>
 </html>
